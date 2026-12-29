@@ -175,8 +175,8 @@ export const PROJECTS: ProjectItem[] = [
       'Defense-in-depth access control combining JWT authentication, MFA verification, and granular RBAC.',
       'Supports secure, revocable, and one-time file sharing backed by automated cryptographic test benchmarks.',
     ],
-    repoUrl: 'https://github.com/tharunvn-dev/Secureshare',
-    repoLabel: 'tharunvn-dev/Secureshare',
+    repoUrl: 'https://github.com/tharunvn2838/SecureShare',
+    repoLabel: 'tharunvn2838/SecureShare',
     architectureVariant: 'crypto',
   },
   {
