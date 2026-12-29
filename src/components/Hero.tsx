@@ -5,7 +5,7 @@ import {
   useSpring,
   useTransform,
 } from 'framer-motion';
-import { ArrowDownRight, Clock } from 'lucide-react';
+import { ArrowDownRight, Download } from 'lucide-react';
 import type { MouseEvent } from 'react';
 import { useEffect, useRef, useState } from 'react';
 import portraitImg from '../assets/tharun-portrait.jpg';
@@ -312,11 +312,12 @@ export function Hero() {
               <ArrowDownRight className="h-4 w-4" />
             </a>
             <a
-              href="#resume"
+              href={PROFILE.resumePath}
+              download={PROFILE.resumeDownloadName}
               className="inline-flex items-center justify-center gap-2 border border-[#F3F0E8]/28 px-6 py-3.5 text-xs font-semibold tracking-[0.18em] text-[#F3F0E8] uppercase transition-all duration-300 hover:border-[#C6A76A] hover:text-[#E5D2A5]"
             >
-              <Clock className="h-4 w-4 text-[#C6A76A]" />
-              <span>Resume Pending</span>
+              <Download className="h-4 w-4" />
+              <span>Resume</span>
             </a>
           </div>
         </motion.div>

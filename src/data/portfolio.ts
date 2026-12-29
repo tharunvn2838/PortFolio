@@ -62,7 +62,7 @@ export const PROFILE = {
   linkedinHandle: 'linkedin.com/in/tharun-v-n',
   resumePath: '/resume/Tharun_VN_Resume.pdf',
   resumeDownloadName: 'Tharun_VN_Resume.pdf',
-  resumePending: true,
+  resumePending: false,
   resumeUpdated: '2026',
   certification: {
     title: 'Industry-Ready Java, Spring Boot, React & Gen AI',
